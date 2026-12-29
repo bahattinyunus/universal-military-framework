@@ -2,9 +2,6 @@
 
 # 🪖 Universal Military Framework (UMF)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ## ⟨ Milli Savunma Doktrini ve Algoritmik Egemenlik Protokolü ⟩
 ### ⟨ State Defense Doctrine & Algorithmic Sovereignty Protocol ⟩
 
